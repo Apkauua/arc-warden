@@ -1,16 +1,48 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
+    <style>
+        body {
+            font-family: Roboto, Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+            color: #3a3636;
+            line-height: 1.4;
+            padding: 20px;
+        }
+        h1, h3 {
+            text-align: center;
+            color :rgb(109, 103, 106)
+        }    
+        header, footer {
+            background-image: url(./assets/image/dota-2-new-frontiers-update-banner.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-color: rgba(199, 189, 189, 0.8);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            
+        }
+    </style>
+         
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-
-    <H1>ARC WARDEN</H1>
-
+    <header>
+        <H1>ARC WARDEN</H1>
+        
+    </header>    
+      
     <main>
-        <H3>Копіює себе, щоб вести війну на два фронти.</H3>
+        <!--Создать кнопку для светлого и темного режима чтения-->
+        
+           
+        <b>Копіює себе, щоб вести війну на два фронти.</b>
+        
         <p>
             Arc Warden - це герой дальнього бою, який спеціалізується на створенні копій самого себе для ведення бою на два фронти одночасно. Його унікальна здатність дозволяє йому створювати "Tempest Double", який має всі здібності та предмети оригінального героя, що робить його надзвичайно гнучким і небезпечним у бою.
         </p>
@@ -20,18 +52,19 @@
         <p>
             Зет, Arc Warden — розбитий уламок тієї стародавньої могутності, що породила самих <a href="https://dota2.fandom.com/ru/wiki/%D0%94%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B9_(%D0%BF%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0)" target="_blank">Стародавніх</a>, і він має намір припинити бій Світла і Темряви. <a href="https://dota2.fandom.com/ru/wiki/Arc_Warden#Flux" target="_blank">Сковуйте одиноких ворогів</a> потоками енергії або перекручуйте простір, створюючи захисне поле для союзників. Закликайте <a href="https://dota2.fandom.com/ru/wiki/Arc_Warden#Spark_Wraith" target="_blank">примарні іскри</a>, що нападають на противників, що наближаються, або ж <a href="https://dota2.fandom.com/ru/wiki/Arc_Warden#Tempest_Double" target="_blank"> повну копію самого себе </a> з усіма предметами і здібностями, здатну розтрощити ворога.
         </p>
+        <div class="sound">
+            <button onclick="playSound()"> <img src="./assets/image/Arc_Warden_minimap_icon.webp" alt="">«Вызов принят не ради одной из крепостей. Обе падут, и раскол закончится.»</button>
+            <audio id="1audio" src="./assets/image/sound/Arcwar_rare_02_ru.mp3.mpeg"></audio>
 
-        <button onclick="playSound()"> <img src="./assets/image/Arc_Warden_minimap_icon.webp" alt="">«Вызов принят не ради одной из крепостей. Обе падут, и раскол закончится.»</button>
-        <audio id="1audio" src="./assets/image/sound/Arcwar_rare_02_ru.mp3.mpeg"></audio>
-
-        <script>
-            function playSound() {
-            let audio = document.getElementById("1audio");
-            audio.play();
-            }
-        </script>
-
-        <h2>ЗДІБНОСТІ</h2>
+            <script>
+                function playSound() {
+                let audio = document.getElementById("1audio");
+                audio.play();
+                }
+            </script>
+        </div>
+        
+        <h3>ЗДІБНОСТІ</h3>
 
         <ul>
             <li>
@@ -72,7 +105,7 @@
     <footer>
         <a href="https://dota2.fandom.com/ru/wiki/Arc_Warden#Flux">Джерело інформації</a>
 
-        <h2>Контакти</h2>
+        <h3>Контакти</h3>
         
         <ul>
             <li>
